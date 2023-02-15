@@ -1,0 +1,10 @@
+Dear leaders
+Thanks for the large language model gathering here for communication. If anyone has the need to customize the language model, you can communicate with me. For example, legal consultation model based on chatgpt, pre-sale customer service consultation with product introduction, and enterprise consultation with professional knowledge
+![image](https://user-images.githubusercontent.com/7564469/219061641-10360884-bc47-4f56-99fd-5c5e0c087db4.png)
+
+The above is the communication WeChat group
+Login address: https://chat.openai.com/auth/login (You need to bring your own ladder before logging in) Plus account 2269597593@qq.com (This account is purchased by me, but if you need to experience it, you can share it for free.) The password email has been sent to the previously contacted people, and the new friends, please send an email to my mailbox, which is the account's mailbox 2269597593@qq.com (Please keep your password properly. It is only used for web chat. Do not create a new key. Web chat does not consume the amount of api.) Note: Because multiple people use one account at the same time, to protect your privacy, please delete your session in time after chat. Don't try this password. You can't change it without mailbox permission
+If you want to apply for a plus account yourself, please refer to: [Tencent Document] How do I register as a chatGPT Plus member https://docs.qq.com/doc/DRGFqTmlZRlREd1dz
+The resources for calling the api of the plus account are valuable. It is recommended to call it within 10 times a day. If you want to test a lot, you can use the key of the free account first
+The new key of the Plus account ($18 in total, but the result will be more accurate and natural) is included in the email (call carefully, within 10 times a day)
+Free account number: account number wuxian1611134@2925.com The key of the 123456qq free account (also $18, the result is random, and the quality is average) sk-sRfQ6YMHuwdAiJNGztiT3BlbkFJgQF9eoatQlbsM39JhbvJ (use this first for debugging)
